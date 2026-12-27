@@ -6,7 +6,12 @@
   "iconURL": "https://github.com/jdjdjdjdde752-lgtm.png",
   "website": "https://github.com/jdjdjdjdde752-lgtm",
   "tintColor": "0A84FF",
-  "featuredApps": ["com.iphonehistory.app", "com.machistory.app", "com.nodespeed.app"],
+  "featuredApps": [
+    "com.iphonehistory.app",
+    "com.machistory.app",
+    "com.nodespeed.app",
+    "com.tempmail.app"
+  ],
   "apps": [
     {
       "name": "历代iPhone",
@@ -27,7 +32,10 @@
           "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {"entitlements": [], "privacy": {}}
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "历代Mac",
@@ -48,7 +56,10 @@
           "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {"entitlements": [], "privacy": {}}
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "节点测速",
@@ -85,7 +96,34 @@
           "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {"entitlements": [], "privacy": {}}
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "临时邮箱",
+      "bundleIdentifier": "com.tempmail.app",
+      "developerName": "小杜",
+      "subtitle": "随机邮箱收验证码",
+      "localizedDescription": "打开自动生成随机邮箱，5秒自动刷新，验证码高亮一键复制，历史邮箱。",
+      "iconURL": "https://raw.githubusercontent.com/jdjdjdjdde752-lgtm/temp-mail/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "5E5CE6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-27T16:52:00+08:00",
+          "localizedDescription": "首版。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/temp-mail/releases/download/v1.0.1/TempMail.ipa",
+          "size": 1400000,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": [
