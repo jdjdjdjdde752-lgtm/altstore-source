@@ -1,0 +1,101 @@
+{
+  "name": "小杜的软件源",
+  "identifier": "com.xiaodu.altstore",
+  "subtitle": "历代iPhone · 历代Mac · 节点测速",
+  "description": "小杜开发的 iOS 软件合集：历代iPhone、历代Mac、节点测速。液态玻璃UI，持续更新。",
+  "iconURL": "https://github.com/jdjdjdjdde752-lgtm.png",
+  "website": "https://github.com/jdjdjdjdde752-lgtm",
+  "tintColor": "0A84FF",
+  "featuredApps": ["com.iphonehistory.app", "com.machistory.app", "com.nodespeed.app"],
+  "apps": [
+    {
+      "name": "历代iPhone",
+      "bundleIdentifier": "com.iphonehistory.app",
+      "developerName": "小杜",
+      "subtitle": "2007-2026 全部55款详细介绍",
+      "localizedDescription": "历代所有 iPhone 详细介绍，官方白底配图，液态玻璃UI，新机型自动更新简介。",
+      "iconURL": "https://raw.githubusercontent.com/jdjdjdjdde752-lgtm/iphone-history/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "1C1C1E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-27T11:02:00+08:00",
+          "localizedDescription": "官方白底配图、新图标、深浅色切换、作者卡片。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/iphone-history/releases/download/v1.0.6/iPhoneHistory.ipa",
+          "size": 1500000,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {"entitlements": [], "privacy": {}}
+    },
+    {
+      "name": "历代Mac",
+      "bundleIdentifier": "com.machistory.app",
+      "developerName": "小杜",
+      "subtitle": "1984-2026 全部50款详细介绍",
+      "localizedDescription": "历代 Mac 详细介绍，分类筛选，官方白底配图，液态玻璃UI。",
+      "iconURL": "https://raw.githubusercontent.com/jdjdjdjdde752-lgtm/mac-history/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "1C1C1E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T15:01:00+08:00",
+          "localizedDescription": "首版：50款机型，分类筛选，自动更新。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/mac-history/releases/download/v1.0.0/MacHistory.ipa",
+          "size": 985000,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {"entitlements": [], "privacy": {}}
+    },
+    {
+      "name": "节点测速",
+      "bundleIdentifier": "com.nodespeed.app",
+      "developerName": "小杜",
+      "subtitle": "延迟测速+IP纯净度+伪装度评估",
+      "localizedDescription": "节点延迟/下载测速，IP纯净度高端评估，流媒体解锁、DNS/WebRTC泄露、伪装度与账号隔离体检。",
+      "iconURL": "https://raw.githubusercontent.com/jdjdjdjdde752-lgtm/node-speed/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-27T14:25:00+08:00",
+          "localizedDescription": "新增伪装度评分与Chrome Profile账号隔离体检。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/node-speed/releases/download/v1.2.0/NodeSpeed.ipa",
+          "size": 1740000,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27T14:15:00+08:00",
+          "localizedDescription": "详细检测与特殊检测：流媒体解锁、DNS泄露、体检报告。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/node-speed/releases/download/v1.1.0/NodeSpeed.ipa",
+          "size": 1700000,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T13:40:00+08:00",
+          "localizedDescription": "首版：延迟下载测速+IP纯净度评估。",
+          "downloadURL": "https://github.com/jdjdjdjdde752-lgtm/node-speed/releases/download/v1.0.0/NodeSpeed.ipa",
+          "size": 1580000,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {"entitlements": [], "privacy": {}}
+    }
+  ],
+  "news": [
+    {
+      "title": "小杜软件源上线",
+      "identifier": "launch-20261227",
+      "caption": "历代iPhone、历代Mac、节点测速已上架",
+      "date": "2026-12-27T15:40:00+08:00",
+      "tintColor": "0A84FF",
+      "notify": false
+    }
+  ]
+}
